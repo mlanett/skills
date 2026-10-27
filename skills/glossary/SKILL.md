@@ -1,6 +1,6 @@
 ---
 name: glossary
-description: Maintain the project glossary (docs/glossary.md) — the canonical vocabulary for a repo's domain. Use when a term is coined, sharpened, or disputed, or when a writing skill needs canonical vocabulary.
+description: Maintain the project glossary (docs/GLOSSARY.md) — the canonical vocabulary for a repo's domain. Use when a term is coined, sharpened, or disputed, or when a writing skill needs canonical vocabulary.
 credits: Adapted from [Matt Pocock](https://github.com/mattpocock/skills)'s domain-modeling skill, with its architecture-decision-record half dropped.
 ---
 
@@ -32,7 +32,7 @@ A priced snapshot of one purchase selection (`checkout.quote`), redeemable at mo
 *Aliases to avoid: offer, estimate.*
 ```
 
-- Each term is a heading, so other documents can deep-link its anchor (e.g. `glossary.md#tombstone`).
+- Each term is a heading, so other documents can deep-link its anchor (e.g. `GLOSSARY.md#tombstone`).
 - The *Defined in* line names the one spec section that owns the definition; see [One owning section](#one-owning-section).
 - Be opinionated. When multiple words exist for the same concept, pick the best one and list the others in the *Aliases to avoid* line.
 - Keep definitions tight: one or two sentences saying what the thing IS, not what it does.
