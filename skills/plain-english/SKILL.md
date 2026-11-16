@@ -102,12 +102,12 @@ For descriptions of systems, e.g. specs, prefer third person and present tense.
 
 ## Negation
 
-Make assertions positive, but when a fact is genuinely negative, say so with a plainly negated verb; do not present a negative fact using positive grammar.
-No as a determiner stays only where verb negation has no natural form: existentials ("there is no pending state") and fixed terms ("no-op").
+Make assertions positive, but when a fact is genuinely negative, say so.
 
-Avoid negative parallelism or self-negation unless there is strong reason to believe that the reader is thinking about the wrong concept.
-The test is whether a reader would plausibly assume the negated thing; in specs, many contrasts pass it.
-What fails the test: the same negation repeated within a sentence or paragraph, negation as pure emphasis, and leading with the negative when the positive claim should come first.
+Prefer "not negation" by negating using a verb, which is more common and natural in English, over "no negation", which sounds formal and stilted.
+No as a determiner is correct when verb negation has no natural form: existentials ("there is no pending state") and fixed terms ("no-op").
+
+Avoid self-negation unless there is strong reason to believe that the reader may be thinking about the wrong concept (a.k.a. "negative parallelism").
 
 ## Formatting
 
