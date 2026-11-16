@@ -91,13 +91,14 @@ This pairing, an *inanimate subject with an animate verb*, reads as personificat
 
 ## Tone
 
-Be conversational; write close to how you would talk. Rewrite paraprosdokians.
-Rewrite to avoid cataphoric teasers and artificial surprises or false urgency.
-
+Be conversational; write close to how you would talk.
 Use definite, specific, concrete language; ground complex operations with examples and scenarios.
 
-For plans and proposals, prefer first person plural and future tense ("we will…").
-For specs, prefer third person and present tense ("it does…").
+Avoid sentences with an unexpected ending for rhetorical effect (a.k.a. "paraprosdokians").
+Avoid phrases used to manufacture artificial suspense or a "clickbait" sense of urgency in writing (a.k.a. "cataphoric teasers").
+
+For statements of action, e.g. plans and proposals, prefer first person plural and future tense.
+For descriptions of systems, e.g. specs, prefer third person and present tense.
 
 ## Negation
 
