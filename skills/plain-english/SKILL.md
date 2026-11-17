@@ -113,18 +113,18 @@ Avoid self-negation unless there is strong reason to believe that the reader may
 
 Use varied structure (lists, code blocks, Mermaid diagrams for workflows).
 Use real headings (`#### Heading`), not double-emphasis pseudo-headings (`**Heading**`).
-Always use Mermaid for diagrams, never ASCII art. Do not use semicolons in mermaid text.
+Always use Mermaid for diagrams, never ASCII art (remember that Mermaid syntax fails on semicolons).
 Write new lines unwrapped; let them go long so the editor can render it properly.
 Make the structure visual: lots of section headers, callouts for especially important information.
 
 Strongly avoid tables due to formatting and readability issues. Only use if the data is clearly tabular, few columns, and narrow.
 A table has failed when its cells hold prose, or when it needs notes underneath re-explaining its rows; convert it to a list and fold the notes into the items.
 
-## Editing an existing document
-
 When editing an existing document, keep its wrapping style so the diff shows only real changes.
 
-When editing an existing document, treat a term as already explained when the document defines it, links to a definition of it, or shares it with the surrounding documents as standard vocabulary.
+## Naming and Terminology
+
+Treat a term as already explained when the document defines it, links to a definition of it, or shares it with the surrounding documents as standard vocabulary.
 A project glossary (see the glossary skill) defines its terms for every document in the repo.
 Explain a term only when no document the reader can reach defines it.
 
