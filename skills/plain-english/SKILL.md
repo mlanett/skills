@@ -24,7 +24,7 @@ A summary map, a self-contained entry (an open question, a scenario), or a brief
 Use common vocabulary.
 
 Concepts should be explained before they are used, unless the reader is expected to already know them.
-If a glossary is available, explanation may be skipped in lieu of a link to the glossary entry.
+If a glossary is available, explanation may be skipped by instead linking to the glossary entry.
 
 ## Words and phrases
 
@@ -101,10 +101,10 @@ For descriptions of systems, e.g. specs, prefer third person and present tense.
 
 Make assertions positive, but when a fact is genuinely negative, say so.
 
-Prefer "not negation" by negating using a verb, which is more common and natural in English, over "no negation", which sounds formal and stilted.
+Prefer "not negation" by negating using a verb, which is more common and natural in English, over "no negation", which negates nouns and sounds stilted.
 No as a determiner is correct when verb negation has no natural form: existentials ("there is no pending state") and fixed terms ("no-op").
 
-Avoid self-negation unless there is strong reason to believe that the reader may be thinking about the wrong concept (a.k.a. "negative parallelism").
+Avoid repeatedly drawing contrasts by negative parallelism unless there is a good reason to believe that the reader may be thinking about the wrong concept.
 
 ## Formatting
 
