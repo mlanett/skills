@@ -19,15 +19,12 @@ Order the points so that each one builds on the ones before it, and the reader c
 State each fact fully once, in its home section; elsewhere, link to it rather than restating it.
 A summary map, a self-contained entry (an open question, a scenario), or a brief top-level statement above the detail section may legitimately restate.
 
-## Concepts and vocabulary
-
-Explain every concept before you use it.
-When a concept has a name, give the idea and the name at the same time.
-Decide before you write which concepts the reader brings and which the document explains.
-When a point needs a concept you have not explained, either explain it in an earlier point or add it to what the reader must bring.
+## Concepts and Vocabulary
 
 Use common vocabulary.
-Clarify ambiguous words by using dedicated terminology, and use the terms consistently.
+
+Concepts should be explained before they are used, unless the reader is expected to already know them.
+If a glossary is available, explanation may be skipped in lieu of a link to the glossary entry.
 
 ## Words and phrases
 
