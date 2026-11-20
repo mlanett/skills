@@ -63,28 +63,14 @@ A fragment drops the words that would tell the reader how its idea connects to t
 
 ## Sentence shape
 
-Keep words that belong together close together.
-The reader holds a subject in memory until its verb arrives, and holds a verb until its object arrives; the longer the gap, the harder the sentence (this is *dependency length*).
-Put long modifiers after the noun they describe rather than before it, and move a long phrase to the end of the sentence rather than between the subject and its verb.
-"The request, after the gateway has validated the token and attached the tenant, reaches the service" becomes "The request reaches the service after the gateway validates the token and attaches the tenant".
+Words that belong together should be close together: a subject near its verb, and a verb near its object.
 
-Avoid object relative clauses, especially reduced ones.
-An *object relative clause* describes a noun by what something else does to it: "the house that the contractors built".
-A *reduced* one drops the "that": "the house the contractors built".
-Both are harder to read than a subject relative ("the contractors who built the house"), and the reduced form removes the one word that signals the clause is starting.
-Prefer to rewrite so the noun is the subject of its own clause; when you keep an object relative, keep the "that".
+Prefer active voice: the actor should be the subject and its action the verb.
+Avoid inanimate subjects with verbs that imply intention or cognition.
 
-Put a hypothetical in a conditional clause, not in a relative clause on a noun.
-"A target the venue withdraws from the option stays redeemable" makes the reader hold "a target" through a clause about the venue before reaching its verb; write "even if the venue withdraws a target from the option, that target stays redeemable".
-The test is whether the clause describes an event that may happen; a clause that only identifies which thing is meant ("the option that the pack was sold under") stays a relative clause.
-When the condition and the consequence each need their own qualifier, give each its own sentence rather than nesting one clause inside another.
+For hypotheticals, use a conditional clause, not a relative clause.
 
-Make the actor the subject and its action the verb.
-A thing may be the subject of a *state* verb, but an action belongs to the person or system that performs it.
-A system may perform mechanical actions ("the service retries the request", "the cache stores the result").
-Do not give a thing a verb that needs a mind: know, want, decide, believe, try, refuse, insist, care, argue, understand, see.
-Write "the function returns an error for an empty input", not "the function refuses empty input"; write "we argue", not "this section argues".
-This pairing, an *inanimate subject with an animate verb*, reads as personification, and the reader must work out who really acts.
+Prefer subject-relative clauses over object-relative clauses.
 
 ## Tone
 
