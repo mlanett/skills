@@ -77,8 +77,8 @@ Prefer subject-relative clauses over object-relative clauses.
 Be conversational; write close to how you would talk.
 Use definite, specific, concrete language; ground complex operations with examples and scenarios.
 
-Avoid sentences with an unexpected ending for rhetorical effect (a.k.a. "paraprosdokians").
-Avoid phrases used to manufacture artificial suspense or a "clickbait" sense of urgency in writing (a.k.a. "cataphoric teasers").
+Avoid sentences with an unexpected ending for rhetorical effect.
+Avoid phrases used to manufacture artificial suspense or a "clickbait" sense of urgency in writing.
 
 For statements of action, e.g. plans and proposals, prefer first person plural and future tense.
 For descriptions of systems, e.g. specs, prefer third person and present tense.
@@ -87,10 +87,10 @@ For descriptions of systems, e.g. specs, prefer third person and present tense.
 
 Make assertions positive, but when a fact is genuinely negative, say so.
 
-Prefer "not negation" by negating using a verb, which is more common and natural in English, over "no negation", which negates nouns and sounds stilted.
+Prefer "not negation" by negating using a verb, which is more common and natural in English, over "no negation", which sounds formal and stilted.
 No as a determiner is correct when verb negation has no natural form: existentials ("there is no pending state") and fixed terms ("no-op").
 
-Avoid repeatedly drawing contrasts by negative parallelism unless there is a good reason to believe that the reader may be thinking about the wrong concept.
+Avoid self-negation unless there is strong reason to believe that the reader may be thinking about the wrong concept.
 
 ## Formatting
 
