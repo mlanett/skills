@@ -48,18 +48,10 @@ Say what you mean: when a literal phrase is available, use it.
 
 ## Information density
 
-Spread information evenly across the text, at a rate the reader can absorb.
-The reader struggles both where a sentence packs in several new ideas and where filler carries none; aim for a steady rate of about one new idea per clause.
-This is *uniform information density*: speakers naturally add optional words where the content is dense and drop them where it is predictable.
-Its opposite, *maximal information density*, always picks the shortest wording; it suits code and math, but makes prose hard to follow.
+Information should be spread evenly, about one new idea per clause (a.k.a. "uniform information density").
+A sentence that packs in several ideas is hard to read, even when it is short.
 
-Make every word tell, and do not explain too much.
-A word tells when it saves the reader effort, not only when it adds content.
-Keep the optional words that mark structure: "that" after a verb ("we ensure that the lock is held"), "so that" for purpose, "that" or "which" on a relative clause, and articles.
-Cut the words that carry nothing: hedges, throat-clearing, and restatement.
-
-Write in short paragraphs; avoid sentence fragments and staccato sentences.
-A fragment drops the words that would tell the reader how its idea connects to the last one, and a run of staccato sentences leaves the reader to rebuild the connections.
+Paragraphs should be short, but sentences should be whole; avoid fragments and staccato sentences.
 
 ## Sentence shape
 
