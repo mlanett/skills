@@ -86,16 +86,14 @@ Avoid self-negation unless there is strong reason to believe that the reader may
 
 ## Formatting
 
-Use varied structure (lists, code blocks, Mermaid diagrams for workflows).
-Use real headings (`#### Heading`), not double-emphasis pseudo-headings (`**Heading**`).
-Always use Mermaid for diagrams, never ASCII art (remember that Mermaid syntax fails on semicolons).
-Write new lines unwrapped; let them go long so the editor can render it properly.
-Make the structure visual: lots of section headers, callouts for especially important information.
+Use varied structure: lists, code blocks, and Mermaid diagrams for workflows.
+Diagrams should be Mermaid, never ASCII art (remember that Mermaid syntax fails on semicolons).
+Headings should be real headings (`#### Heading`), not bold text; use plenty of them, and callouts for especially important information.
 
-Strongly avoid tables due to formatting and readability issues. Only use if the data is clearly tabular, few columns, and narrow.
-A table has failed when its cells hold prose, or when it needs notes underneath re-explaining its rows; convert it to a list and fold the notes into the items.
+Lines should be unwrapped so the editor can render them, except in an existing document that wraps; keep its style so the diff shows only real changes.
 
-When editing an existing document, keep its wrapping style so the diff shows only real changes.
+Tables are hard to read and should be rare: only for data that is clearly tabular and narrow.
+A table whose cells hold prose, or which needs notes beneath it, should be a list.
 
 ## Naming and Terminology
 
