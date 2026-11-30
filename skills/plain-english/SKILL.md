@@ -99,11 +99,7 @@ When editing an existing document, keep its wrapping style so the diff shows onl
 
 ## Naming and Terminology
 
-Treat a term as already explained when the document defines it, links to a definition of it, or shares it with the surrounding documents as standard vocabulary.
-A project glossary (see the glossary skill) defines its terms for every document in the repo.
-Explain a term only when no document the reader can reach defines it.
+Named things are identifiers: decision titles, section names, quoted phrases from other documents, code-formatted terms, and recurring labels (like a spec's "Why." paragraphs).
+Reword the prose around them, but keep the names verbatim, since other documents refer to them.
 
-Treat named things as identifiers: decision titles, section names, quoted phrases from other documents, code-formatted terms, and recurring structural labels (like a spec's "Why." rationale paragraphs).
-Reword the prose around them; keep the names themselves verbatim, since other documents refer to them.
-
-Always keep normative language (must, must not, shall, never) at full strength when rephrasing, so that we do not change any contracts.
+Normative language (must, must not, shall, never) keeps its full strength when rephrased, so that contracts do not change.
