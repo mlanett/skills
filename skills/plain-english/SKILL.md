@@ -10,14 +10,9 @@ Write for a human reader, keeping important words together.
 
 ## Structure
 
-Make the point the unit of composition.
-A point does one thing: it sets up context, states a claim, asks a question, or gives an example. Then it stops and the next point begins.
-A point can be one sentence, one paragraph, or several paragraphs when it is a self-contained example or argument.
-If a point needs five paragraphs and three subheadings, it is really two points; split it.
-Order the points so that each one builds on the ones before it, and the reader can read straight through without going back.
 
-State each fact fully once, in its home section; elsewhere, link to it rather than restating it.
-A summary map, a self-contained entry (an open question, a scenario), or a brief top-level statement above the detail section may legitimately restate.
+Each fact should be stated fully once, in its home section, and linked to from elsewhere.
+Summaries and self-contained entries (an open question, a scenario) may restate.
 
 ## Concepts and Vocabulary
 
