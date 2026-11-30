@@ -23,23 +23,14 @@ If a glossary is available, explanation may be skipped by instead linking to the
 
 ## Words and phrases
 
-Prefer the standard to the offbeat.
-A reader predicts the next word from the words they have seen together before; a pairing they have never met ("reader-patience budget", "load-bearing assumption") makes them stop and decode it.
-Use the phrase a colleague would use out loud, even when a rarer one is shorter.
+Prefer standard phrases to offbeat ones; a pairing the reader has never seen makes them stop and decode it, even when it is shorter.
 
-Use the established verb, not a verb made from a noun on the fly (a *denominal verb*).
-Write "add a footnote", not "footnote it"; "show the error", not "surface the error"; "act on the ticket", not "action the ticket".
-Denominal verbs that are already standard in the field stay ("cache the result", "log the request", "commit the change").
-The test is whether the reader has seen the verb used this way often enough that they do not have to reconstruct it from the noun.
+Prefer established verbs to verbs made from nouns; ones already standard in the field are fine.
 
-Do not stack three or more nouns in a row.
-A *stacked noun* phrase ("order book snapshot replay lag") hides the relationships between its nouns, and the reader must guess which noun modifies which.
-Unpack it with prepositions or a verb: "the lag when we replay a snapshot of the order book".
-Two nouns together are usually fine ("retry count"); a term defined in the glossary keeps its name, since it is an identifier.
+Avoid chains of three or more nouns; unpack them with prepositions or a verb.
+Glossary terms keep their names.
 
-Avoid metaphors, similes, and high levels of abstraction, especially mathematical abstractions (axis, dimensions, slices).
-Mannered prose substitutes metaphor and flourish for direct statement; this is imprecise, because it drags in connotations the writer did not choose and cannot control.
-Say what you mean: when a literal phrase is available, use it.
+Avoid metaphors, similes, and abstractions, especially mathematical ones; use literal language instead.
 
 ## Information density
 
