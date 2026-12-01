@@ -10,7 +10,6 @@ Write for a human reader, keeping important words together.
 
 ## Structure
 
-
 Each fact should be stated fully once, in its home section, and linked to from elsewhere.
 Summaries and self-contained entries (an open question, a scenario) may restate.
 
