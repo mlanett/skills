@@ -82,7 +82,7 @@ A table whose cells hold prose, or which needs notes beneath it, should be a lis
 
 ## Naming and Terminology
 
-Named things are identifiers: decision titles, section names, quoted phrases from other documents, code-formatted terms, and recurring labels (like a spec's "Why." paragraphs).
+Named things are identifiers: decision titles, section names, quoted phrases from other documents, code-formatted terms, and recurring labels.
 Reword the prose around them, but keep the names verbatim, since other documents refer to them.
 
 Normative language (must, must not, shall, never) keeps its full strength when rephrased, so that contracts do not change.
